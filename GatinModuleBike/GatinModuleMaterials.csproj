@@ -68,8 +68,4 @@
     <Resource Include="Pictures\UER2QD.jpg" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="DB\" />
-  </ItemGroup>
-
 </Project>
