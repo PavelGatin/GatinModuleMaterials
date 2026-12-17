@@ -12,21 +12,27 @@
     <None Remove="Pictures\1.JPG" />
     <None Remove="Pictures\10.JPG" />
     <None Remove="Pictures\2.JPG" />
+    <None Remove="Pictures\2G3280.jpg" />
     <None Remove="Pictures\3.JPG" />
+    <None Remove="Pictures\3L7RCZ.jpg" />
+    <None Remove="Pictures\3XBOTN.jpeg" />
     <None Remove="Pictures\4.JPG" />
     <None Remove="Pictures\5.JPG" />
     <None Remove="Pictures\6.JPG" />
     <None Remove="Pictures\7.JPG" />
     <None Remove="Pictures\8.JPG" />
     <None Remove="Pictures\9.JPG" />
+    <None Remove="Pictures\BPV4MM.jpg" />
+    <None Remove="Pictures\F895RB.jpg" />
     <None Remove="Pictures\icon.ico" />
     <None Remove="Pictures\icon.jpg" />
     <None Remove="Pictures\icon.png" />
+    <None Remove="Pictures\JVL42J.jpg" />
+    <None Remove="Pictures\MIO8YV.jpg" />
     <None Remove="Pictures\picture.png" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Content Include="Pictures\icon.ico" />
+    <None Remove="Pictures\PMEZMH.jpg" />
+    <None Remove="Pictures\S72AM3.jpg" />
+    <None Remove="Pictures\UER2QD.jpg" />
   </ItemGroup>
 
   <ItemGroup>
@@ -42,20 +48,20 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="Pictures\1.JPG" />
-    <Resource Include="Pictures\10.JPG" />
-    <Resource Include="Pictures\2.JPG" />
-    <Resource Include="Pictures\3.JPG" />
-    <Resource Include="Pictures\4.JPG" />
-    <Resource Include="Pictures\5.JPG" />
-    <Resource Include="Pictures\6.JPG" />
-    <Resource Include="Pictures\7.JPG" />
-    <Resource Include="Pictures\8.JPG" />
-    <Resource Include="Pictures\9.JPG" />
+    <Resource Include="Pictures\2G3280.jpg" />
+    <Resource Include="Pictures\3L7RCZ.jpg" />
+    <Resource Include="Pictures\3XBOTN.jpeg" />
+    <Resource Include="Pictures\BPV4MM.jpg" />
+    <Resource Include="Pictures\F895RB.jpg" />
     <Resource Include="Pictures\icon.ico" />
     <Resource Include="Pictures\icon.jpg" />
     <Resource Include="Pictures\icon.png" />
+    <Resource Include="Pictures\JVL42J.jpg" />
+    <Resource Include="Pictures\MIO8YV.jpg" />
     <Resource Include="Pictures\picture.png" />
+    <Resource Include="Pictures\PMEZMH.jpg" />
+    <Resource Include="Pictures\S72AM3.jpg" />
+    <Resource Include="Pictures\UER2QD.jpg" />
   </ItemGroup>
 
   <ItemGroup>
